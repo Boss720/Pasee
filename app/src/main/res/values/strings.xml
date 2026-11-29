@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Paseo HUD</string>
+
+    <!-- Navigation -->
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_stream">Stream</string>
+    <string name="nav_configure">Configure</string>
+
+    <!-- Overlay Service & Notification -->
+    <string name="overlay_channel_name">Paseo Live Overlay</string>
+    <string name="overlay_channel_desc">Keeps the floating Paseo workspace HUD active and synced in real time.</string>
+    <string name="overlay_notif_title">Paseo HUD Active</string>
+    <string name="overlay_notif_watching">Monitoring %1$s (%2$d%%)</string>
+    <string name="overlay_notif_disconnected">Waiting for Paseo daemon connection</string>
+    <string name="overlay_notif_action_stop">Hide Overlay</string>
+
+    <!-- Overlay Permission & Controls -->
+    <string name="overlay_permission_title">Display Over Other Apps Required</string>
+    <string name="overlay_permission_body">Grant overlay permission so Paseo HUD can float live workspace progress above your other apps.</string>
+    <string name="overlay_permission_grant">Grant Permission</string>
+    <string name="overlay_launch">Launch Floating Overlay</string>
+    <string name="overlay_stop">Stop Floating Overlay</string>
+    <string name="overlay_active_badge">OVERLAY LIVE</string>
+    <string name="overlay_inactive_badge">OVERLAY OFF</string>
+
+    <!-- Connection States -->
+    <string name="status_connected">Connected</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_reconnecting">Reconnecting</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_error">Connection Error</string>
+
+    <!-- Dashboard & Empty States -->
+    <string name="connect_now">Connect</string>
+    <string name="disconnect_now">Disconnect</string>
+    <string name="reconnect_now">Reconnect</string>
+    <string name="empty_workspace_title">No Live Workspace Telemetry Yet</string>
+    <string name="empty_workspace_body">Configure your Paseo daemon WebSocket URL (for example ws://10.0.2.2:6767/ws or your LAN/Tailscale host) and target workspace ID to stream real-time agent progress.</string>
+    <string name="go_to_configure">Configure Daemon</string>
+    <string name="active_agents_header">Active Agents</string>
+    <string name="no_agents_yet">No agent sessions reported for this workspace yet.</string>
+    <string name="pending_approvals_header">Pending Approvals</string>
+    <string name="approve_action">Approve</string>
+    <string name="deny_action">Deny</string>
+    <string name="activity_throughput_header">Real-Time Event Pulse</string>
+
+    <!-- Stream Screen -->
+    <string name="stream_empty_title">Awaiting Daemon Frames</string>
+    <string name="stream_empty_body">Incoming WebSocket updates from your Paseo daemon will appear here in real time.</string>
+    <string name="clear_stream">Clear</string>
+    <string name="send_ping">Refresh</string>
+
+    <!-- Configure Screen -->
+    <string name="config_daemon_section">Paseo Daemon Connection</string>
+    <string name="config_url_label">Daemon WebSocket URL</string>
+    <string name="config_url_hint">ws://10.0.2.2:6767/ws</string>
+    <string name="config_workspace_label">Target Workspace ID or Name</string>
+    <string name="config_workspace_hint">e.g. storefront-main or leave blank for all</string>
+    <string name="config_token_label">Auth / Bearer Token (Optional)</string>
+    <string name="config_token_hint">Optional daemon token</string>
+    <string name="config_auto_reconnect">Auto-Reconnect WebSocket</string>
+    <string name="config_save_connect">Save &amp; Connect</string>
+    <string name="config_hud_section">Floating HUD Appearance</string>
+    <string name="config_start_compact">Start Minimized as Pill</string>
+    <string name="config_snap_edge">Snap Pill to Screen Edge</string>
+    <string name="config_show_sparkline">Show Event Sparkline</string>
+    <string name="config_show_diffs">Show Git Diff Counters</string>
+    <string name="config_opacity_label">Overlay Opacity</string>
+    <string name="config_preview_title">Interactive HUD Preview</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_drag_handle">Drag floating overlay</string>
+    <string name="cd_expand_overlay">Expand floating overlay</string>
+    <string name="cd_collapse_overlay">Minimize floating overlay</string>
+    <string name="cd_close_overlay">Close floating overlay</string>
+    <string name="cd_open_app">Open Paseo HUD app</string>
+    <string name="cd_reconnect">Reconnect to Paseo daemon</string>
+    <string name="cd_hero_banner">Paseo telemetry visualization backdrop</string>
+</resources>

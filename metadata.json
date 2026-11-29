@@ -1,0 +1,6 @@
+{
+  "name": "Paseo HUD",
+  "description": "Real-time floating Android overlay for monitoring Paseo workspace progress, active agents, diffs, and live updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
